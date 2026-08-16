@@ -40,7 +40,7 @@
     {
       "id": "blockrun",
       "name": "BlockRun",
-      "description": "Plug your AI agent into 41 LLMs, live data APIs, and secure code runtime. One install for OpenClaw, Claude Code, or Franklin. Pay per call in USDC via x402 — no API keys.",
+      "description": "Plug your AI agent into 41 LLMs, live data APIs, and secure code runtime. One install for OpenClaw, Claude Code, or Franklin. Pay per call in USDC via x402 \u2014 no API keys.",
       "categories": [
         "ai",
         "infrastructure",
@@ -79,6 +79,24 @@
         "defi",
         "tokens",
         "pools"
+      ]
+    },
+    {
+      "id": "colombia-trm",
+      "name": "Colombia TRM",
+      "description": "Official Colombian TRM (USD/COP) from Superintendencia Financiera. Prepaid x402, no API key.",
+      "categories": [
+        "data",
+        "pricing"
+      ],
+      "serviceUrl": "https://x402.lagaceta.net",
+      "tags": [
+        "trm",
+        "colombia",
+        "usd-cop",
+        "fx",
+        "superfinanciera",
+        "banrep"
       ]
     },
     {

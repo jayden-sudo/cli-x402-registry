@@ -1,0 +1,38 @@
+{
+  "ENABLE": true,
+  "id": "colombia-trm",
+  "name": "Colombia TRM",
+  "description": "Official Colombian TRM (USD/COP) from Superintendencia Financiera. Prepaid x402, no API key.",
+  "categories": [
+    "data",
+    "pricing"
+  ],
+  "serviceUrl": "https://x402.lagaceta.net",
+  "tags": [
+    "trm",
+    "colombia",
+    "usd-cop",
+    "fx",
+    "superfinanciera",
+    "banrep"
+  ],
+  "docs": [
+    "https://x402.lagaceta.net/llms.txt",
+    "https://x402.lagaceta.net/openapi.json"
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/trm",
+      "description": "Official Colombian TRM (USD/COP) for the current vigencia",
+      "pricing": {
+        "type": "fixed",
+        "amount": "0.005",
+        "per": "request"
+      }
+    }
+  ],
+  "network": "eip155:8453",
+  "currency": "USDC",
+  "note": "Source: Superintendencia Financiera de Colombia dataset mcec-87by. Fail-closed if upstream dies."
+}
